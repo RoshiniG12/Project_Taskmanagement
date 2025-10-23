@@ -1,0 +1,167 @@
+[
+  {
+    "taskId": "1a2b3c4d-5e6f-7g8h-9i0j-1k2l3m4n5o6p",
+    "title": "Complete Project Documentation",
+    "description": "Write comprehensive documentation for the Task Management API including setup instructions and API endpoints",
+    "status": "in-progress",
+    "priority": "high",
+    "dueDate": "2024-02-15T23:59:59Z",
+    "tags": ["documentation", "api", "important"],
+    "createdAt": "2024-02-10T09:00:00Z",
+    "updatedAt": "2024-02-10T14:30:00Z"
+  },
+  {
+    "taskId": "2b3c4d5e-6f7g-8h9i-0j1k-2l3m4n5o6p7q",
+    "title": "Set up GitHub Repository",
+    "description": "Initialize git repository, create proper folder structure, and push to GitHub",
+    "status": "completed",
+    "priority": "high",
+    "dueDate": "2024-02-10T18:00:00Z",
+    "tags": ["git", "github", "setup"],
+    "createdAt": "2024-02-10T08:00:00Z",
+    "updatedAt": "2024-02-10T12:45:00Z"
+  },
+  {
+    "taskId": "3c4d5e6f-7g8h-9i0j-1k2l-3m4n5o6p7q8r",
+    "title": "Implement Task Filtering",
+    "description": "Add filtering functionality for tasks by status, priority, and tags",
+    "status": "pending",
+    "priority": "medium",
+    "dueDate": "2024-02-12T17:00:00Z",
+    "tags": ["development", "filtering", "backend"],
+    "createdAt": "2024-02-10T10:15:00Z",
+    "updatedAt": "2024-02-10T10:15:00Z"
+  },
+  {
+    "taskId": "4d5e6f7g-8h9i-0j1k-2l3m-4n5o6p7q8r9s",
+    "title": "Write Unit Tests",
+    "description": "Create comprehensive test cases for all API endpoints using Jest",
+    "status": "pending",
+    "priority": "medium",
+    "dueDate": "2024-02-14T16:00:00Z",
+    "tags": ["testing", "jest", "quality"],
+    "createdAt": "2024-02-10T11:30:00Z",
+    "updatedAt": "2024-02-10T11:30:00Z"
+  },
+  {
+    "taskId": "5e6f7g8h-9i0j-1k2l-3m4n-5o6p7q8r9s0t",
+    "title": "Design API Response Format",
+    "description": "Standardize API response structure for success and error cases",
+    "status": "completed",
+    "priority": "low",
+    "dueDate": "2024-02-09T15:00:00Z",
+    "tags": ["api-design", "response-format"],
+    "createdAt": "2024-02-09T09:00:00Z",
+    "updatedAt": "2024-02-09T14:20:00Z"
+  },
+  {
+    "taskId": "6f7g8h9i-0j1k-2l3m-4n5o-6p7q8r9s0t1u",
+    "title": "Add Input Validation",
+    "description": "Implement robust input validation for all request bodies",
+    "status": "in-progress",
+    "priority": "high",
+    "dueDate": "2024-02-11T13:00:00Z",
+    "tags": ["validation", "security", "backend"],
+    "createdAt": "2024-02-10T07:45:00Z",
+    "updatedAt": "2024-02-10T13:15:00Z"
+  },
+  {
+    "taskId": "7g8h9i0j-1k2l-3m4n-5o6p-7q8r9s0t1u2v",
+    "title": "Create Postman Collection",
+    "description": "Build comprehensive Postman collection for API testing",
+    "status": "pending",
+    "priority": "medium",
+    "dueDate": "2024-02-13T12:00:00Z",
+    "tags": ["postman", "testing", "documentation"],
+    "createdAt": "2024-02-10T14:00:00Z",
+    "updatedAt": "2024-02-10T14:00:00Z"
+  },
+  {
+    "taskId": "8h9i0j1k-2l3m-4n5o-6p7q-8r9s0t1u2v3w",
+    "title": "Implement Error Handling",
+    "description": "Add global error handling middleware for consistent error responses",
+    "status": "completed",
+    "priority": "high",
+    "dueDate": "2024-02-10T11:00:00Z",
+    "tags": ["error-handling", "middleware", "backend"],
+    "createdAt": "2024-02-10T06:30:00Z",
+    "updatedAt": "2024-02-10T10:45:00Z"
+  },
+  {
+    "taskId": "9i0j1k2l-3m4n-5o6p-7q8r-9s0t1u2v3w4x",
+    "title": "Add CORS Configuration",
+    "description": "Configure CORS to allow cross-origin requests from frontend applications",
+    "status": "completed",
+    "priority": "low",
+    "dueDate": "2024-02-10T10:00:00Z",
+    "tags": ["cors", "security", "frontend"],
+    "createdAt": "2024-02-10T08:15:00Z",
+    "updatedAt": "2024-02-10T09:30:00Z"
+  },
+  {
+    "taskId": "0j1k2l3m-4n5o-6p7q-8r9s-0t1u2v3w4x5y",
+    "title": "Set up Logging Middleware",
+    "description": "Implement Morgan logging for request monitoring and debugging",
+    "status": "completed",
+    "priority": "medium",
+    "dueDate": "2024-02-10T09:00:00Z",
+    "tags": ["logging", "morgan", "debugging"],
+    "createdAt": "2024-02-10T07:00:00Z",
+    "updatedAt": "2024-02-10T08:45:00Z"
+  },
+  {
+    "taskId": "1k2l3m4n-5o6p-7q8r-9s0t-1u2v3w4x5y6z",
+    "title": "Optimize API Performance",
+    "description": "Implement caching and optimize database queries for better performance",
+    "status": "pending",
+    "priority": "low",
+    "dueDate": "2024-02-16T14:00:00Z",
+    "tags": ["performance", "optimization", "caching"],
+    "createdAt": "2024-02-10T15:20:00Z",
+    "updatedAt": "2024-02-10T15:20:00Z"
+  },
+  {
+    "taskId": "2l3m4n5o-6p7q-8r9s-0t1u-2v3w4x5y6z7a",
+    "title": "Create API Documentation",
+    "description": "Write detailed API documentation with examples for each endpoint",
+    "status": "in-progress",
+    "priority": "high",
+    "dueDate": "2024-02-14T18:00:00Z",
+    "tags": ["documentation", "api", "swagger"],
+    "createdAt": "2024-02-10T12:00:00Z",
+    "updatedAt": "2024-02-10T16:30:00Z"
+  },
+  {
+    "taskId": "3m4n5o6p-7q8r-9s0t-1u2v-3w4x5y6z7a8b",
+    "title": "Implement Search Functionality",
+    "description": "Add search capability to find tasks by title and description",
+    "status": "pending",
+    "priority": "medium",
+    "dueDate": "2024-02-13T15:00:00Z",
+    "tags": ["search", "functionality", "backend"],
+    "createdAt": "2024-02-10T13:45:00Z",
+    "updatedAt": "2024-02-10T13:45:00Z"
+  },
+  {
+    "taskId": "4n5o6p7q-8r9s-0t1u-2v3w-4x5y6z7a8b9c",
+    "title": "Add Task Sorting",
+    "description": "Implement sorting by due date, priority, and creation date",
+    "status": "completed",
+    "priority": "medium",
+    "dueDate": "2024-02-10T16:00:00Z",
+    "tags": ["sorting", "functionality", "backend"],
+    "createdAt": "2024-02-10T08:30:00Z",
+    "updatedAt": "2024-02-10T15:15:00Z"
+  },
+  {
+    "taskId": "5o6p7q8r-9s0t-1u2v-3w4x-5y6z7a8b9c0d",
+    "title": "Set up Environment Variables",
+    "description": "Configure environment variables for different deployment environments",
+    "status": "in-progress",
+    "priority": "low",
+    "dueDate": "2024-02-11T11:00:00Z",
+    "tags": ["environment", "configuration", "deployment"],
+    "createdAt": "2024-02-10T14:45:00Z",
+    "updatedAt": "2024-02-10T16:00:00Z"
+  }
+]
